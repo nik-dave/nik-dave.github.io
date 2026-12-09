@@ -3,9 +3,9 @@
   location: "Eindhoven, The Netherlands & Brussels, Belgium"
   dates: "Sep. 2018 – Dec. 2022"
   details:
-    - "Fully funded European Joint Doctorate programme within the Marie Skłodowska-Curie Innovative Training Network (MSCA-ITN-EJD ProTechTion), in collaboration with Canon Production Printing."
-    - "Doctoral research: Multiscale modelling of through-thickness liquid transport and dimensional stability of paper sheets."
-
+    - "Developed analytical, numerical and finite element models for coupled liquid transport and hygromechanical behaviour in porous materials."
+    - "Investigated physical mechanisms across material and structural scales using constitutive modelling, multiscale methods and computational homogenisation."
+    - "Evaluated modelling assumptions, numerical behaviour and physical interpretation within an industrial-academic research collaboration with Canon Production Printing B.V., Venlo, NL."
 - degree: "M.Sc. Computational Mechanics"
   institution: "Swansea University & Universitat Politècnica de Catalunya (UPC)"
   location: "Swansea, Wales, United Kingdom & Barcelona, Spain"
@@ -13,4 +13,4 @@
   details:
     - "Erasmus Mundus joint master's programme completed with Distinction."
     - "Fully funded Erasmus Mundus scholarship, with additional Swansea University and CIMNE, UPC scholarships."
-    - "Master thesis: Modelling of electromechanical transduction (piezoelectricity) at finite deformation."
+    - "Master thesis: Developed and implemented MATLAB based coupled electromechanical models for piezoelectric transduction at finite deformation, including numerical analysis of electromechanical response and instability."

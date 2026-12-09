@@ -3,9 +3,10 @@
 # ============================================================
 name: "Nik Dave"
 title: "Senior Engineer | PhD Mechanical Engineering"
+#title: "Senior Engineer | PhD Computational Mechanics, Multiphysics & Experimental Research"
 department: ""
 college: ""
-institution: "ASML"
+institution: ""
 institution_location: "Veldhoven, The Netherlands"
 email: nikdave.work@gmail.com
 phone: ""  # shown on About/Team PI cards and the generated CV header; leave blank to omit

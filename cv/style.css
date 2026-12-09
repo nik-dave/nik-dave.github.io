@@ -82,11 +82,14 @@ body {
    row is short enough to sit at a comfortable size without crowding. */
 .cv-contact {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: center;
-  gap: 3px 14px;
-  font-size: 8.4pt;
+  align-items: center;
+  gap: 0 12px;
+  font-size: 8pt;
+  white-space: nowrap;
 }
+
 
 .cv-contact-profiles {
   margin-top: 3px;

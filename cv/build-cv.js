@@ -106,7 +106,13 @@ const profileContacts = [];
 if (links.linkedin) profileContacts.push(['linkedin', links.linkedin, 'LinkedIn']);
 if (links.github) profileContacts.push(['github', links.github, 'GitHub']);
 
-const affiliation = [config.title, config.institution].filter(Boolean).join(', ');
+const cvTitle =
+  'Senior Engineer | PhD Computational Mechanics, Multiphysics & Experimental Research';
+
+const affiliation = [cvTitle, config.institution]
+  .filter(Boolean)
+  .join(', ');
+
 const officeLine = [config.office_city || config.institution_location].filter(Boolean).join('');
 
 // ---------------------------------------------------------------------------
@@ -120,18 +126,22 @@ parts.push(
     `<h1>${html(config.name)}</h1>` +
     `<p class="cv-affiliation">${html(affiliation)}</p>` +
     (officeLine ? `<p class="cv-office">${html(officeLine)}</p>` : '') +
-    contactRow(reachContacts, 'cv-contact-reach') +
-    contactRow(profileContacts, 'cv-contact-profiles') +
+    contactRow(
+      [...reachContacts, ...profileContacts],
+      'cv-contact-reach'
+    ) +
   `</header>`
 );
 
 const cvSummary =
-  'Mechanical engineer with a PhD and a career spanning automotive R&D, ' +
-  'computational mechanics, industrial research and semiconductor technology. ' +
-  'Experience ranges from automotive CFD and thermal engineering through an ' +
-  'Erasmus Mundus MSc and joint industrial doctorate to advanced semiconductor ' +
-  'engineering at ASML, combining engineering delivery, scientific research ' +
-  'and technical leadership.';
+  'Mechanical engineer with a PhD and extensive industrial R&D experience spanning computational mechanics,' +
+  ' multiphysics modelling and experimental engineering. My work combines analytical and' +
+  ' finite element modelling, coupled electromechanical behaviour, thermal-fluid simulation and model' +
+  ' verification. At ASML, I have developed semiconductor metrology models and experimental diagnostics' +
+  ' supported by Python based analysis. I bring a first principles approach to complex engineering' +
+  ' problems, connecting physical understanding, numerical methods and experimental evidence.';
+
+
 
 parts.push(
   section(
@@ -181,7 +191,7 @@ const cvExpertise = [
       'Computational Fluid Dynamics (CFD)',
       'Automotive Thermal Management',
       'Conjugate Heat Transfer',
-      'HVAC & Cooling Systems',
+      'HVAC Systems',
       'Hydrodynamics',
     ],
   },
@@ -199,13 +209,22 @@ const cvExpertise = [
     items: [
       'STAR-CCM+',
       'COMSOL Multiphysics',
-      'MSC Marc/Mentat',
+      'MSC Marc',
       'LaVision DaVis',
       'PowerFLOW / PowerTHERM',
       'Siemens NX / Teamcenter',
       'Git',
     ],
   },
+  {
+  category: 'Leadership & Ways of Working',
+  items: [
+    'Technical Leadership',
+    'Requirements Engineering',
+    'Cross Functional Collaboration',
+    'Agile / Scrum / SAFe',
+  ],
+},
 ];
 
 const expertiseGroups = cvExpertise
@@ -324,7 +343,7 @@ const footerTemplate = `
       path: path.join(outDir, 'cv.pdf'),
       format: 'Letter',
       printBackground: true,
-      margin: { top: '15mm', bottom: '16mm', left: '18mm', right: '18mm' },
+      margin: { top: '10mm', bottom: '16mm', left: '18mm', right: '18mm' },
       displayHeaderFooter: true,
       headerTemplate: '<span></span>',
       footerTemplate,

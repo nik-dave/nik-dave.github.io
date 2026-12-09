@@ -7,10 +7,10 @@ professional_experience:
     location: "Veldhoven, The Netherlands"
     dates: "Dec. 2024 – Present"
     highlights:
-      - "Work within semiconductor defectivity engineering, supporting particle contamination analysis and experimental technology development."
-      - "Owner and co-developer of a Python based particle tracking analysis tool supporting engineering investigations."
-      - "Scrum Master for a multidisciplinary defectivity test and development team, supporting planning, delivery and continuous improvement."
-      - "Collaborate across experimental diagnostics, CFD and external technology partners on particle transport and defectivity investigations."
+      - "Develop experimental diagnostic approaches for atmospheric particle transport and surface interaction investigations."
+      - "Contribute to 3D Particle Tracking Velocimetry setup development, optical calibration, trajectory reconstruction and measurement quality assessment."
+      - "Owner and co-developer of a Python based trajectory analysis tool supporting statistical evaluation and engineering interpretation."
+      - "Coordinate multidisciplinary technical activities and support delivery, mentoring and continuous improvement as Scrum Master."
 
   - position: "Functional Design Engineer"
     company: "ASML (via Bright Society)"
