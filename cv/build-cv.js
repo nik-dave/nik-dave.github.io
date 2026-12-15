@@ -134,12 +134,12 @@ parts.push(
 );
 
 const cvSummary =
-  'Mechanical engineer with a PhD and extensive industrial R&D experience spanning computational mechanics,' +
-  ' multiphysics modelling and experimental engineering. My work combines analytical and' +
-  ' finite element modelling, coupled electromechanical behaviour, thermal-fluid simulation and model' +
-  ' verification. At ASML, I have developed semiconductor metrology models and experimental diagnostics' +
-  ' supported by Python based analysis. I bring a first principles approach to complex engineering' +
-  ' problems, connecting physical understanding, numerical methods and experimental evidence.';
+  'Mechanical engineer with a PhD and over 15 years of experience in physics based modelling, numerical simulation' +
+  ' and industrial R&D. My background includes senior CFD engineering roles at Jaguar Land Rover and Mercedes-Benz,' +
+  ' followed by MSc and PhD research in computational mechanics and multiphysics modelling. At ASML,' +
+  ' I have combined semiconductor metrology modelling with experimental diagnostics and close collaboration' +
+  ' with CFD specialists in particle transport investigations. I bring strong modelling judgement, numerical verification' +
+  ' experience and the ability to connect simulation results with physical evidence and engineering decisions.';
 
 
 

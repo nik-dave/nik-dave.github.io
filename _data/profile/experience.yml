@@ -43,8 +43,7 @@ professional_experience:
     location: "Sindelfingen, Germany"
     dates: "Jan. 2015 – Aug. 2016"
     highlights:
-      - "Thermal management and digital prototyping analysis for automotive systems."
-      - "CFD/CAE analysis covering HVAC, electronic cooling, heat exchangers and vehicle thermal performance."
+      - "Led CFD and thermal engineering investigations supporting automotive development, including HVAC, electronics cooling, heat exchangers and conjugate heat transfer."
       - "Multidisciplinary engineering using STAR-CCM+, Siemens NX and MATLAB to support design development and simulation efficiency."
 
   - position: "CFD & Thermal Engineer"
@@ -52,8 +51,7 @@ professional_experience:
     location: "Gaydon, England, United Kingdom"
     dates: "Jul. 2011 – Jan. 2015"
     highlights:
-      - "Underhood thermal and CFD analysis for vehicle development programmes."
-      - "Exhaust heat protection, cooling system analysis and collaboration with aerodynamics, wind tunnel and HVAC teams."
+      - "Developed and applied CFD models for vehicle thermal management, underhood flow and heat protection, collaborating with aerodynamics, wind tunnel and HVAC engineering teams."
       - "Developed modelling/preprocessing approaches to improve computational efficiency and integration between virtual and physical testing."
 
 # Teaching & Mentoring Experience
