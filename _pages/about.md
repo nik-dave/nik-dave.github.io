@@ -15,7 +15,7 @@ permalink: /about/
 <p class="pi-title">{{ site.title }}</p>
 {% if site.department %}<p class="pi-dept">{{ site.department }}</p>{% endif %}
 {% if site.college %}<p class="pi-dept">{{ site.college }}</p>{% endif %}
-<p class="pi-address">{{ site.institution }}{% if site.institution_location %}, {{ site.institution_location }}{% endif %}</p>
+<p class="pi-address">{% if site.institution != "" %}{{ site.institution }}{% if site.institution_location %}, {% endif %}{% endif %}{{ site.institution_location }}</p>
 
 <div class="pi-links">
 {% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link" title="Email"><i class="fa-solid fa-envelope"></i></a>{% endif %}
